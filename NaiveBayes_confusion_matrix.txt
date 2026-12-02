@@ -1,0 +1,7 @@
+NaiveBayes — 10-Fold Cross Validation
+
+Confusion matrix [TN, FP, FN, TP]: [1121, 653, 59, 167]
+Accuracy: 64.40%
+Precision: 0.204
+Recall: 0.739
+F1-score: 0.319

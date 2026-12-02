@@ -1,0 +1,7 @@
+J48 — 10-Fold Cross Validation
+
+Confusion matrix [TN, FP, FN, TP]: [1575, 199, 161, 65]
+Accuracy: 82.00%
+Precision: 0.246
+Recall: 0.288
+F1-score: 0.265

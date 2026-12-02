@@ -1,0 +1,7 @@
+RandomForest — 10-Fold Cross Validation
+
+Confusion matrix [TN, FP, FN, TP]: [1760, 14, 211, 15]
+Accuracy: 88.75%
+Precision: 0.517
+Recall: 0.066
+F1-score: 0.118

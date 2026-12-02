@@ -1,0 +1,7 @@
+Logistic — 10-Fold Cross Validation
+
+Confusion matrix [TN, FP, FN, TP]: [1755, 19, 207, 19]
+Accuracy: 88.70%
+Precision: 0.500
+Recall: 0.084
+F1-score: 0.144
